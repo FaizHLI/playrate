@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>playrate — what to finish next</title>
+<meta name="description" content="Evidence-based insights on your game backlog, play rate, and what to finish next.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>🎮</text></svg>">
+</head>
+<body>
+
+<!-- `playrate publish` inlines the dataset here so the published page is a
+     single self-contained file. When it stays null the page fetches the JSON
+     that `playrate build` wrote, which is how the local server serves it. -->
+<script id="playrate-data" type="application/json">null</script>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="mark">play<span>rate</span></div>
+    <div class="eyebrow" id="generated"></div>
+    <div class="spacer"></div>
+    <button class="ghost-btn" id="theme-toggle" type="button" aria-label="Switch colour theme">Theme</button>
+  </header>
+
+  <main id="app">
+    <p class="prose">Loading…</p>
+  </main>
+
+  <footer>
+    <p>
+      playrate reads Backloggd, Steam, HowLongToBeat and IGDB and reports what
+      your own history says. Every figure carries the number of observations
+      behind it; anything thin is marked as thin.
+    </p>
+  </footer>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

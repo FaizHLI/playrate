@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "playrate"
+version = "0.1.0"
+description = "Evidence-based insights on your game backlog, play rate, and what to finish next."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "requests>=2.31",
+    "playwright>=1.44",
+    "howlongtobeatpy>=1.0.21",
+]
+
+[project.scripts]
+playrate = "playrate.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["playrate*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

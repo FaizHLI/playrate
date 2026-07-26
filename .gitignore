@@ -1,0 +1,25 @@
+# Personal data never belongs in this repo. `playrate publish` is the only
+# thing that moves your data anywhere, and it pushes to the gh-pages branch
+# after asking you first.
+/data/
+/web/data/
+*.local.json
+dist/
+
+# Screenshots of a real dashboard show a real library and real hours.
+# Keep them out unless you have decided to publish yours.
+/docs/screenshot.png
+/docs/*.local.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# OS
+Thumbs.db
+.DS_Store
